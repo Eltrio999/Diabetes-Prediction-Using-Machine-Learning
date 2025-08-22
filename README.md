@@ -72,7 +72,4 @@ Users can enter values such as glucose, BMI, age, insulin level, etc., and get p
 
 ### Prediction Example
 ![Prediction Result](images/Picture2.png)
-Run locally:
-```bash
-pip install streamlit scikit-learn pandas numpy
-streamlit run app.py
+
